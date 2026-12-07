@@ -1,0 +1,56 @@
+.work-sample {
+  --sample-line: #bbbeb6;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1.05rem, 2.3vw, 2.5rem);
+  border: 1px solid #d2d3cb;
+  border-top: 3px solid #90613d;
+  color: #242f2b;
+  background: #f9f9f4;
+  line-height: 1.48;
+}
+
+.sample-heading { max-width: 75ch; }
+.sample-label, .sample-key { color: #52615b; font-size: .9rem; }
+.sample-label { font-weight: 600; }
+.sample-heading h4 {
+  margin: .28rem 0 .58rem;
+  font-size: clamp(1.55rem, 2.5vw, 2.45rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+.sample-heading p, .sample-spec dd, .sample-conclusion, .sample-table { font-size: 1rem; }
+.sample-plan {
+  margin-top: 1.3rem;
+}
+.sample-drawing { min-width: 0; }
+.sample-drawing img { display: block; width: 100%; height: auto; }
+.sample-key { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .6rem 0 0; }
+.sample-flow-key { width: 1.4rem; border-top: .2rem solid #926031; }
+.sample-node-key { width: .68rem; height: .68rem; margin-left: .5rem; border: 2px solid #714c36; border-radius: 50%; }
+.sample-spec { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.25rem; margin-top: .9rem; }
+.sample-spec > div { padding: .65rem 0; border-top: 1px solid var(--sample-line); }
+.sample-spec dt { font: 600 1rem/1.35 "Barlow", sans-serif; letter-spacing: normal; }
+.sample-spec dd { margin: .2rem 0 0; color: inherit; }
+.sample-table { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 1.3rem 0 0; }
+.sample-table :is(th, td) { padding: .65rem .75rem; border-bottom: 1px solid var(--sample-line); vertical-align: top; text-align: left; }
+.sample-table thead th { background: #e7eae3; font-weight: 600; }
+.sample-table tbody th { font-weight: 600; }
+.sample-table tr > :first-child { width: 25%; }
+.sample-conclusion { margin: 1rem 0 0; padding-left: .85rem; border-left: 2px solid #946541; }
+.sample-conclusion strong { display: block; margin-bottom: .15rem; }
+.sample-caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+@media (max-width: 700px) {
+  .sample-spec { grid-template-columns: 1fr; gap: 0; }
+  .sample-table :is(th, td) { padding: .55rem .32rem; hyphens: auto; overflow-wrap: anywhere; }
+  .sample-table tr > :first-child { width: 26%; }
+}
+@media (max-width: 480px) {
+  .sample-table, .sample-table thead, .sample-table tbody { display: block; }
+  .sample-table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sample-table thead th:first-child { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+  .sample-table tbody th:first-child { grid-column: 1 / -1; width: auto; padding-bottom: .15rem; border: 0; }
+  .sample-table td { padding-top: .2rem; }
+}

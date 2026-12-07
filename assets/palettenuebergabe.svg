@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="270" viewBox="0 0 520 270" role="img" aria-labelledby="name description">
+  <title id="name">Materialfluss von der Vorzone ins Hochregallager</title>
+  <desc id="description">Ein schematischer Hallengrundriss. Paletten passieren zwei Pufferplätze, bevor sie nach Freigabe am Punkt Ü1 ins Lager gelangen.</desc>
+  <defs>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+      <path d="M15 0H0V15" fill="none" stroke="#dee1d9" stroke-width=".7"/>
+    </pattern>
+    <pattern id="rollers" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M.6 0v8" stroke="#9aa7a1" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="bays" width="15" height="13" patternUnits="userSpaceOnUse">
+      <rect width="15" height="13" fill="#d2dbd4"/>
+      <path d="M0 0h15v13H0zM1 1l13 11M14 1L1 12" fill="none" stroke="#8b9b91" stroke-width=".65"/>
+    </pattern>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="m1 1 10 5-10 5z" fill="#926031"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="518" height="268" fill="#f3f5ef" stroke="#bcc3ba"/>
+  <rect x="1" y="1" width="518" height="268" fill="url(#grid)"/>
+  <g fill="none" stroke="#43534c">
+    <path d="M26 139V30h468v205H26v-68" stroke-width="3"/>
+    <path d="M30 139V34h460v197H30v-64" stroke-width="1"/>
+    <path d="M278 34v91m0 54v52" stroke-width="2"/>
+  </g>
+  <g fill="#506056">
+    <rect x="23" y="27" width="7" height="7"/><rect x="151" y="27" width="7" height="7"/>
+    <rect x="275" y="27" width="7" height="7"/><rect x="403" y="27" width="7" height="7"/>
+    <rect x="491" y="27" width="7" height="7"/><rect x="23" y="232" width="7" height="7"/>
+    <rect x="151" y="232" width="7" height="7"/><rect x="275" y="232" width="7" height="7"/>
+    <rect x="403" y="232" width="7" height="7"/><rect x="491" y="232" width="7" height="7"/>
+  </g>
+  <g fill="url(#bays)" stroke="#68796e" stroke-width="1">
+    <rect x="338" y="74" width="128" height="15"/><rect x="338" y="100" width="128" height="15"/>
+    <rect x="338" y="177" width="128" height="15"/><rect x="338" y="203" width="128" height="15"/>
+  </g>
+  <g fill="url(#rollers)" stroke="#899a90" stroke-width="1.4">
+    <rect x="26" y="140" width="286" height="25"/><rect x="316" y="140" width="148" height="25"/>
+  </g>
+  <g fill="#e1e4d9" stroke="#7c887c" stroke-width="1.4">
+    <rect x="105" y="137" width="30" height="31"/><rect x="177" y="137" width="30" height="31"/>
+  </g>
+  <g fill="none" stroke="#926031" stroke-width="3">
+    <path d="M40 152h47" marker-end="url(#arrow)"/><path d="M138 152h28" marker-end="url(#arrow)"/>
+    <path d="M212 152h47" marker-end="url(#arrow)"/><path d="M293 152h102" marker-end="url(#arrow)"/>
+  </g>
+  <circle cx="278" cy="152" r="8" fill="#f6eee1" stroke="#714c36" stroke-width="3"/>
+  <path d="M278 140v-20l-14-14h-30M106 173v10h100v-10" fill="none" stroke="#6b786d" stroke-width="1.4"/>
+  <g fill="#293d33" font-family="Arial, Helvetica, sans-serif">
+    <g font-size="19" font-weight="700">
+      <text x="44" y="61">Vorzone</text><text x="295" y="61">Hochregallager</text>
+      <text x="224" y="98" fill="#714c36">Ü1</text>
+    </g>
+    <text x="77" y="210" font-size="17">2 Pufferplätze</text>
+  </g>
+</svg>
